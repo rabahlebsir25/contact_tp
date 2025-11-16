@@ -1,0 +1,44 @@
+[
+    {
+        "nom": "Mbappé",
+        "prenom": "Kylian",
+        "email": "kylian.mbappe@gmail.com",
+        "telephone": "0654321890",
+        "photo": "assets/images/mbappe.png"
+    },
+    {
+        "nom": "Zidane",
+        "prenom": "Zineddine",
+        "email": "z.zidane@gmail.com",
+        "telephone": "0654321890",
+        "photo": "assets/images/zidane.png"
+    },
+    {
+        "nom": "Beckham",
+        "prenom": "David",
+        "email": "beckham@gmail.com",
+        "telephone": "0654321890",
+        "photo": "assets/images/beckham.png"
+    },
+    {
+        "nom": "Ronaldo",
+        "prenom": "Cristiano",
+        "email": "ronaldo@gmail.com",
+        "telephone": "0654321890",
+        "photo": "assets/images/ronaldo.png"
+    },
+    {
+        "nom": "Benzema",
+        "prenom": "Karim",
+        "email": "karim.benzema@gmail.com",
+        "telephone": "0654321890",
+        "photo": "assets/images/benzema.png"
+    },
+    {
+        "nom": "Messi",
+        "prenom": "Lionel",
+        "email": "messi@gmail.com",
+        "telephone": "0654321890",
+        "photo": "assets/images/messi.png"
+    }
+]
